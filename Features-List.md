@@ -29,10 +29,15 @@
 * As a logged in user, I want to be able to create my own playlists.
          * When I'm on the ```/playlists/new``` page I will be able to:
                           * Set the name of the playlist
+
                           * Add a graphic for my playlist
+
                           * See the total number of songs I have in the playlist
+
                           * See the details of the songs in my playlist (Name, Author, Length of Song)
+
                           * Add new songs to the playlist
+
                           * Delete songs from my playlist
                  * After submitting the information, I will be re-directed to the main page where:
                           * I'll be able to see my playlist and upon pressing its name I will be able to see all of my playlists' details
