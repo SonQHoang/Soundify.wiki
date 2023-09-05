@@ -4,7 +4,7 @@
 
 * As an unregisted and unauthorized uzer, I want to be able to sign up for Soundify via a sign-up form.
 
- * When I'm on the /signup page:
+ * When I'm on the ```/signup``` page:
       * I'll be able to enter my username, first name, last name, an optional bio, my email, and set a password
 *** Assuming I've inputted all of the information correctly, I'll be able to access the site and start using it sfunctions
 
