@@ -49,6 +49,7 @@
 
 ### Creating Albums
 
+* As a logged in user, I want to be able to create my own albums.
     * When I'm on the ```/albums/new``` page I will be able to:
 
            * Set the name of the playlist
