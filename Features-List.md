@@ -2,9 +2,14 @@
 
 ## Feature 1 - Users [Partial CRUD]
 
-* Users should be able to create a profile
-* Users should be able to update their profile information
-* Users should be able to delete their profile
+* As an unregisted and unauthorized uzer, I want to be able to sign up for Soundify via a sign-up form.
+
+** When I'm on the /signup page:
+*** I'll be able to enter my username, first name, last name, an optional bio, my email, and set a password
+*** Assuming I've inputted all of the information correctly, I'll be able to access the site and start using it sfunctions
+
+*** If I've inputted any information incorrectly, the form will indicate which fields need to be corrected and will still have the information that I had submitted previously
+
 
 ## Feature 2 - Playlists [Full CRUD]
 * Users should be able to create a new playlist
