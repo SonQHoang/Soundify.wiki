@@ -46,14 +46,20 @@
                         
 
 ## Feature 3 - Albums [Full CRUD]
-         * When I'm on the ```/albums/new``` page I will be able to:
-                          * Set the name of the playlist
-                          * Add a graphic for the album
-                          * See the total number of songs I have in the album
-                          * See the details of the songs in the album (Name, Author, Length of Song)
-                          * Add new songs to the album
-                          * Delete songs from my album
-         * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my albums' details
+    * When I'm on the ```/albums/new``` page I will be able to:
+           * Set the name of the playlist
+
+           * Add a graphic for the album
+
+           * See the total number of songs I have in the album
+
+           * See the details of the songs in the album (Name, Author, Length of Song)
+
+           * Add new songs to the album
+
+           * Delete songs from my album
+
+    * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my albums' details
 
          * Once here, I'll be able to update the information if I want by pressing the ```Update Album``` button, which will direct me to ```/albums/update``` where I'll be able to:
                           * Update the information in my album
