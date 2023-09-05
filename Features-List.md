@@ -2,7 +2,7 @@
 
 ## Feature 1 - Users [Partial CRUD]
 
-## Sign Up
+### Sign Up
 
 * As an unregisted and unauthorized user, I want to be able to sign up for Soundify via a sign-up form.
 
@@ -12,7 +12,7 @@
 
       * If I've inputted any information incorrectly, the form will indicate which fields need to be corrected and will still have the information that I had submitted previously
 
-## Log In
+### Log In
 
 * As an registered and unauthorized user, I can access the website via a log-in form
      * When I'm on the ```/login``` page:
@@ -24,7 +24,7 @@
 
 ## Feature 2 - Playlists [Full CRUD]
 
-** Creating Playlists
+### Creating Playlists
 
 * As a logged in user, I want to be able to create my own playlists.
     * When I'm on the ```/playlists/new``` page I will be able to:
@@ -46,7 +46,11 @@
                         
 
 ## Feature 3 - Albums [Full CRUD]
+
+### Creating Albums
+
     * When I'm on the ```/albums/new``` page I will be able to:
+
            * Set the name of the playlist
 
            * Add a graphic for the album
