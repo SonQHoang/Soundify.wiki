@@ -61,9 +61,10 @@
 
     * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my albums' details
 
-         * Once here, I'll be able to update the information if I want by pressing the ```Update Album``` button, which will direct me to ```/albums/update``` where I'll be able to:
-                          * Update the information in my album
-                          * Delete my album if I desire to
+    * Once here, I'll be able to update the information if I want by pressing the ```Update Album``` button, which will direct me to ```/albums/update``` where I'll be able to:
+           * Update the information in my album
+
+           * Delete my album if I desire to
                           
 
 
