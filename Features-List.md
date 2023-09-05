@@ -18,13 +18,13 @@
 * Users should be able to update their uploaded songs.
 * Users should be able to delete their uploaded songs.
 
-## Feature 4 - Likes
-* Users should be able to view the likes on a song.
-* Users should be able to like a song.
-* Users should be able to unlike a song.
-
-## Feature 5 - Albums
+## Feature 4 - Albums
 * Users should be able to view all albums created by users.
 * Users should be able to add songs to an album they created.
 * Users should be able to remove songs from their albums.
 * Users should be able to delete their albums.
+
+## Feature 5 - Likes
+* Users should be able to view the likes on a song.
+* Users should be able to like a song.
+* Users should be able to unlike a song.
