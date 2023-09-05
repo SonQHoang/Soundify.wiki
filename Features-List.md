@@ -1,6 +1,6 @@
 # Soundify
 
-##Feature 1 - Users [Partial CRUD]
+## Feature 1 - Users [Partial CRUD]
 
 * Users should be able to create a profile
 * Users should be able to update their profile information
