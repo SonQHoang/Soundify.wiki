@@ -43,12 +43,14 @@
 
            * Add new songs to the playlist, which should be reflected in the total number of songs I have in the album
 
+    * After submitting the changes, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my albums' details
+
 ### Deleting Albums
 
 * As a logged in user, I want to be able to delete my own albums.
     * When I'm on the ```/albums/update``` page I will have the option to:
 
-           * Delete songs from my album
+           * Delete songs from my album, which should result in the song in question being removed from the song list and the total number of songs decreasing
 
            * Delete the entire album if I should choose so, which will direct me back to the ```/albums``` page.
 
@@ -68,18 +70,31 @@
 
            * Add new songs to the playlist
 
-           * Delete songs from my playlist
-
            * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my playlists' details
 
-    * Once here, I'll be able to update the information if I want by pressing the ```Update Playlist``` button, which will direct me to ```/playlists/update```
-                       
+### Reading Playlists
 
-    * Once here, I'll be able to update the information if I want by pressing the ```Update Album``` button, which will direct me to ```/albums/update``` where I'll be able to:
+       * See the name of the playlist
 
-           * Update the information in my album
+       * See the graphic for the playlist
 
-           * Delete my album if I desire to
+       * See the total number of songs I have in the playlist along with their details (Name, Author, Length of Song)
+
+       * Be able to see the playlist as well on the sidebar of ```/```
+
+* As a logged in user, I want to be able to update any of my playlists.
+    * When I'm on the ```/playlists/update``` page I will be able to:
+
+           * Update the information in my playlist such as updating the playlist graphic or updating the name of the playlist
+
+           * Add songs to the playlist which should adjust the total song count of the playlist
+
+* As a logged in user, I want to be able to delete any of my playlists.
+    * When I'm on the ```/playlists/update``` page I will be able to:
+
+           * Delete songs from the playlist which should adjust the total song count of the playlist
+
+           * Delete the entire album if I should choose so, which will direct me back to the ```/playlists``` page.
 
 ## Feature 3 - User Profiles [Partial CRUD]
 
