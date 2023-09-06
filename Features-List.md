@@ -89,6 +89,8 @@
 
            * Add songs to the playlist which should adjust the total song count of the playlist
 
+    * After submitting the changes, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my updated details of my playlist
+
 * As a logged in user, I want to be able to delete any of my playlists.
     * When I'm on the ```/playlists/update``` page I will be able to:
 
