@@ -45,6 +45,7 @@
                        
 
     * Once here, I'll be able to update the information if I want by pressing the ```Update Album``` button, which will direct me to ```/albums/update``` where I'll be able to:
+
            * Update the information in my album
 
            * Delete my album if I desire to
