@@ -1,1 +1,1 @@
-![Soundify (2)](https://github.com/SonQHoang/Soundify/assets/116997524/bf01b523-8aa7-4fc8-b63a-0b1c054ea886)
+![Soundify (3)](https://github.com/SonQHoang/Soundify/assets/116997524/c41adc34-e678-4b71-981a-27e45cad762f)
