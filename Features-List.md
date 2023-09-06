@@ -70,7 +70,7 @@
 
            * Add new songs to the playlist
 
-           * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my playlists' details
+           * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my playlists' details.
 
 ### Reading Playlists
 
@@ -96,7 +96,7 @@
 
            * Delete songs from the playlist which should adjust the total song count of the playlist
 
-           * Delete the entire album if I should choose so, which will direct me back to the ```/playlists``` page.
+           * Delete the entire playlist if I should choose so, which will direct me back to the ```/playlists``` page where I'll be able to see that the playlist is now deleted.
 
 ## Feature 3 - User Profiles [Partial CRUD]
 
