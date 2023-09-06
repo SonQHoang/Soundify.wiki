@@ -54,6 +54,9 @@
 
            * Delete the entire album if I should choose so, which will direct me back to the ```/albums``` page where I'll be able to see the changes that I made.
 
+    * After submitting these changes, I will be rediected to the ```/albums``` page where I'll be able to see the changes that I made.
+
+
 ## Feature 2 - Playlists [Full CRUD]
 
 ### Creating Playlists
@@ -96,7 +99,9 @@
 
            * Delete songs from the playlist which should adjust the total song count of the playlist
 
-           * Delete the entire playlist if I should choose so, which will direct me back to the ```/playlists``` page where I'll be able to see that the playlist is now deleted.
+           * Delete the entire playlist if I should choose so.
+
+After submitting the changes, I will be redirected back to the ```/playlists``` page where I'll be able to see that the playlist is question deleted / has been adjusted.
 
 ## Feature 3 - User Profiles [Partial CRUD]
 
