@@ -11,15 +11,46 @@
 
            * Add a graphic for the album
 
-           * See the total number of songs I have in the album
+           * Set the total number of songs I have in the album
 
-           * See the details of the songs in the album (Name, Author, Length of Song)
+           * Set the details of the songs in the album (Name, Author, Length of Song)
 
            * Add new songs to the album
 
            * Delete songs from my album
 
     * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my albums' details
+
+### Reading Albums
+
+* As a logged in user, I want to be able to see the album that I've created.
+    * When I'm on the ```/albums/<int:albums``` page I will be able to:
+
+           * See the name of the playlist
+
+           * See the graphic for the album
+
+           * See the total number of songs I have in the album along with their details (Name, Author, Length of Song)
+
+### Updating Albums
+
+* As a logged in user, I want to be able to update my own albums.
+    * When I'm on the ```/albums/update``` page I will be able to:
+
+           * Change the name of the playlist
+
+           * Change the graphic for the album
+
+           * Add new songs to the playlist, which should be reflected in the total number of songs I have in the album
+
+### Deleting Albums
+
+* As a logged in user, I want to be able to delete my own albums.
+    * When I'm on the ```/albums/update``` page I will have the option to:
+
+           * Delete songs from my album
+
+           * Delete the entire album if I should choose so, which will direct me back to the ```/albums``` page.
 
 ## Feature 2 - Playlists [Full CRUD]
 
@@ -83,7 +114,7 @@
 * Users should be able to like a song.
 * Users should be able to unlike a song.
 
-## Bonus Feature 6 : Crossfade [Partial CRUD]
+## Bonus Feature 6 : Crossfade [Full CRUD]
 * Users can create create custom crossfade profiles, specifying different crossfade durations for different song types e.g.: shorter crossfades for upbeaet playlists, longer crossfades for more mellow playlists 
 * Users can read their current crossfade settings and view a list of available crossfade profiles and their descriptions
 * Users can update their cross fade settings by changing the crossfade duration
