@@ -82,3 +82,11 @@
 * Users should be able to view the likes on a song.
 * Users should be able to like a song.
 * Users should be able to unlike a song.
+
+## Bonus Feature 6 : Crossfade [Partial CRUD]
+* Users can create create custom crossfade profiles, specifying different crossfade durations for different song types e.g.: shorter crossfades for upbeaet playlists, longer crossfades for more mellow playlists 
+* Users can read their current crossfade settings and view a list of available crossfade profiles and their descriptions
+* Users can update their cross fade settings by changing the crossfade duration
+* Users can also modify their custom crossfade profiles, adjusting duration or description
+* Users can delete their curstom crossfade profiles
+* Users can deacticate crossfade entirely by setting duration to zero
