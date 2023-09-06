@@ -1,6 +1,6 @@
 # Soundify
 
-## Feature 1 - Users [Partial CRUD]
+## Feature 1 - User Profiles [Partial CRUD]
 
 ### Sign Up
 
