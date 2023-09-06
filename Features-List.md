@@ -19,7 +19,7 @@
 
            * Delete songs from my album
 
-    * After submitting the information, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my albums' details
+    * After submitting the information, I will be re-directed to the main page where I'll be able to see all of my albums and upon pressing the name of the album I created, I will be able to see all of that albums' details
 
 ### Reading Albums
 
@@ -43,7 +43,7 @@
 
            * Add new songs to the playlist, which should be reflected in the total number of songs I have in the album
 
-    * After submitting the changes, I will be re-directed to the main page where I'll be able to see my playlist and upon pressing its name I will be able to see all of my albums' details
+    * After submitting the changes, I will be re-directed to the main page where I'll be able to see my albums and upon pressing the name of the album that I updated I will be able to see all of that albums' details
 
 ### Deleting Albums
 
@@ -52,7 +52,7 @@
 
            * Delete songs from my album, which should result in the song in question being removed from the song list and the total number of songs decreasing
 
-           * Delete the entire album if I should choose so, which will direct me back to the ```/albums``` page.
+           * Delete the entire album if I should choose so, which will direct me back to the ```/albums``` page where I'll be able to see the changes that I made.
 
 ## Feature 2 - Playlists [Full CRUD]
 
